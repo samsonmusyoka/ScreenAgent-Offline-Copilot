@@ -22,6 +22,10 @@
 - Optional: a local [Vosk model](https://alphacephei.com/vosk/models) folder (set in Settings)
 - Optional: an OpenAI-compatible LLM endpoint (OpenAI, OpenRouter, Groq, Ollama, etc.). Local Ollama requires no key; cloud keys are DPAPI-protected.
 
+## Portable install (no .NET required)
+
+Download **[ScreenAgent.exe](https://github.com/samsonmusyoka/ScreenAgent-Offline-Copilot/releases/download/v1.0.0/ScreenAgent.exe)** (Windows 10/11 x64, ~241 MB), verify it against [ScreenAgent.exe.sha256](https://github.com/samsonmusyoka/ScreenAgent-Offline-Copilot/releases/download/v1.0.0/ScreenAgent.exe.sha256), and run it. The self-contained executable bundles the .NET runtime; no installer or separate .NET installation is needed. Windows SmartScreen may warn because the binary is not yet code-signed.
+
 ## Build and run
 
 ```powershell
