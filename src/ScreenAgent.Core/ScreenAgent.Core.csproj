@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <AssemblyName>ScreenAgent.Core</AssemblyName>
+    <RootNamespace>ScreenAgent.Core</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <NoWarn>$(NoWarn);CA1416;CA1422;SYSLIB0014</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.1.0" />
+    <PackageReference Include="FlaUI.Core" Version="4.0.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="PdfPig" Version="0.1.9" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="System.Speech" Version="8.0.0" />
+    <PackageReference Include="Vosk" Version="0.3.38" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\system_prompt_command_enhancer.txt" LogicalName="ScreenAgent.Core.system_prompt_command_enhancer.txt" />
+    <EmbeddedResource Include="..\..\question_classifier_system_prompt.txt" LogicalName="ScreenAgent.Core.question_classifier_system_prompt.txt" />
+    <EmbeddedResource Include="..\..\answer_strategy_system_prompt.txt" LogicalName="ScreenAgent.Core.answer_strategy_system_prompt.txt" />
+    <EmbeddedResource Include="..\..\autotype_safety_blocklist.json" LogicalName="ScreenAgent.Core.autotype_safety_blocklist.json" />
+  </ItemGroup>
+</Project>

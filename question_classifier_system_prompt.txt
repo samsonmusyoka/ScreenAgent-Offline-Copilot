@@ -1,0 +1,15 @@
+Classify the user's question into exactly one of these 17 types:
+behavioral_star, behavioral_non_star, technical_coding, technical_conceptual, technical_system_design, situational, case_study, competency, culture_fit, salary_negotiation, logistics, brainteaser, product_sense, data_analysis, open_ended, clarifying, general.
+
+Expected format: STAR, CARL, concise-bullet, code-plus-explanation, walkthrough, trade-off-discussion, one-liner, structured-answer.
+
+Return strict JSON:
+{"isQuestion":true,"addressedToUser":true,"questionType":"behavioral_star","topicTags":["leadership"],"difficulty":3,"expectedFormat":"STAR","confidence":0.9,"rationale":"brief reason"}
+
+Rules:
+- addressedToUser is false for questions about a third party or general group discussion.
+- Salary/compensation questions are salary_negotiation. Never guess a salary number.
+- Coding requests require code-plus-explanation; system design requires walkthrough.
+- Classic "tell me about a time" is behavioral_star. Hypothetical "what would you do if" is situational, NOT STAR.
+- Logistics includes start date, notice period, visa, location, availability and process.
+- Confidence reflects clarity, not how hard the question is. Output JSON only.

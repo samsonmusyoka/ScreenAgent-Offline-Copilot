@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "immutable": true,
+  "fieldNamePatterns": ["password", "passcode", "pin", "cvv", "cvc", "card", "ssn", "social security", "otp", "one-time", "one time", "verification code", "seed phrase", "seed-phrase", "banking", "社会"],
+  "surfacePatterns": ["banking", "brokerage", "payment", "checkout", "crypto wallet", "metamask", "coinbase", "paypal", "venmo", "cash app", "wire transfer"],
+  "processPatterns": ["consent.exe", "logonui.exe", "credentialui.exe", "banking", "brokerage"],
+  "windowPatterns": ["user account control", "windows security", "credentials", "sign in to", "payment", "checkout", "transfer money"]
+}

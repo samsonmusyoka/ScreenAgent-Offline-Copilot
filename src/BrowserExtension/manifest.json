@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "ScreenAgent Local Bridge",
+  "version": "1.0.0",
+  "description": "Explicitly paired, local-only bridge to ScreenAgent. No telemetry or remote relay.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["ws://127.0.0.1:17373/*", "http://127.0.0.1:17373/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "ScreenAgent Bridge" },
+  "options_page": "options.html"
+}

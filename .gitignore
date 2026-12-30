@@ -1,0 +1,19 @@
+## Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+artifacts/
+
+## Local secrets and user data
+settings.json
+*.db
+*.db-*
+.env
+.env.*
+
+## Editor
+.idea/
+*.swp
